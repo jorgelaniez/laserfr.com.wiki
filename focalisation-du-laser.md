@@ -1,0 +1,23 @@
+<p>focalisation du laser</p>
+<p>Pourquoi <span class="STYLE12"><a href="http://www.laserfr.com/">pointeur laser</a></span> de faisceau de lumière de brillance renversé une certaine longueur, largeur près de là, mais il n'y a pas de distance</p>
+<p>Un endroit lointain grande, car il y a angle de divergence du laser. Bien qu'il semble projecteurs, mais il y a un point de vue, plus la distance, la divergence plus sévère ,, place sera.</p>
+<p>2: Le faisceau laser est irradié à chercher bien loin parti, parce que d'une gamme limitée de la laser lui-même, le plus la distance, la luminosité devient faible, théoriquement atteindre un noeud peut voir l'endroit se disparu.</p>
+<p>Œil nu est difficile de voir cela et juger ce noeud. Par conséquent, le faisceau de lumière de <a href="http://www.laserfr.com/pointeur-laser-vert-1000mw-pas-cher.html"><strong>laser astronomie</strong></a> dans l'oeil humain et la vision pouvez placer disparu.<br />
+  Si vous utilisez un télescope, si le laser lui-même est le pouvoir, la gamme de faisceau sur la distance visuel humain humaine, vous pouvez voir avec un faisceau de télescope plus loin.</p>
+<p>Concentrant </p>
+<p>Lampe de poche réglable, en réglant la focalisation du laser, pour obtenir le meilleur effet de rendement thermique</p>
+<p><a href="http://www.laserfr.com/pointeur-laser-vert-5000mw-5en1.html"><img src="http://www.laserfr.com/img/HQ010003/852.jpg" alt="pointeur laser 5000mw astronomie" width="519" height="228" border="0" /></a></p>
+<p>La lumière laser à travers la lentille pour <a href="http://www.psycoteca.it/profiles/blogs/comparaison-de-pointeur-laser-1000mw">ajuster</a> la tête de la lampe de poche de laser , formera l'objet d'une position dans la tête de la lampe<br />
+  gamme Focus est généralement pour l'estuaire de la lumière laser à l'intérieur d'un mètre<br />
+  La meilleure position de mise au point, ajustée à une gamme de 10 à 20 cm dans le meilleur bouche la lumière, qui est le point focal au sein de la gamme de la chaleur du laser formé le plus d'effet.</p>
+<p>Comment trouver la mise au point du laser en ajustant, pour les joueurs de jouer comme quelque chose est très important en termes de<br />
+  Ici pour parler d'une sorte de simple,</p>
+<p>Entré en contact avec la <span class="STYLE12"><a href="http://www.laserfr.com/200mw-lampe-de-poche-laser-vert-kgl-619.html">lampe de poche laser 200mw</a></span> peut être un peu sombre par endroits, la main tenir les commutateurs laser, lumières laser, puis ajuster la bague de mise au point d'autre part, lentement réglage fin, tandis que la réglementation, tout en observant une distance de 20 cm lampe de poche bouche la lumière, vous trouverez la lumière réglable, il ya des changements subtils dans l'épaisseur, et à un certain point, par rapport à la plus petite, alors ce point est l'objet de cette position.<br />
+  Avec l'ajustement, vous trouverez le point plus beaux déplaçant lentement, ce est à dire avec un accent laser réglable est en mouvement.<br />
+  En général, la distance entre la lampe de poche de l'efficacité thermique focal à l'intérieur de la bouche de 10 à 40 cm maximum.</p>
+<p>Si le sentiment ne est pas évident à la lumière, des amis fumeurs peuvent cracher tabac sur la lumière <strong><a href="http://www.laserfr.com/laser-vert-point-300mw-KGL-619.html">laser 300mw</a></strong> aura évidemment de voir le plus beau point de la lumière, qui est la distance focale de la lumière laser.</p>
+<p><a href="http://www.laserfr.com/pointeur-laser-bleu-30000mw-puissant.html"><img src="http://www.laserfr.com/img/HQ070047/18.jpg" alt="pointeur laser 30000mw" width="581" height="323" border="0" /></a></p>
+<p>Peuvent également jouer un spot laser sur un objet, tels que le clavier, ou sur les matches. Au sein d'une distance d'environ 10 à 20 cm meilleur.<br />
+  Puis tout en ajustant la bague de mise au point, tout en <a href="http://videolla.com/10869/shows/qpm26zo0/pointeur-laser-bleu-30000mw-trs-puissant">observant</a> l'objet frappé la taille du spot laser. Avec l'ajustement, le spot laser sera de grand à petit, ou de petite à grande.<br />
+  Spot laser de succès observé sur l'objet est moins, ce est la distance focale de la lumière laser.</p>
+<p>Notez que, ne pas mettre l'accent transféré d'une lampe de poche aussi, comme transféré dans 5 cm, de sorte que, si vous fermez l'objet de point de fumée, l'objet émise, peuvent rendre la lentille sale. En général, la position focale à 10 cm -20 cm pour ce poste objets ponctuels, <a href="http://pressreleaseping.com/comparaison-de-pointeur-laser-1000mw">poussière</a> ne affecte pas la lentille.</p>
